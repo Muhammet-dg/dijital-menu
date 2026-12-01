@@ -1,0 +1,201 @@
+@using System.Globalization
+@model KafeMenu.Models.AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Menü Yönetimi";
+    Layout = "_AdminLayout";
+    var trCulture = CultureInfo.GetCultureInfo("tr-TR");
+
+    static (string CssClass, string IconClass) GetCategoryStyle(string category) => category switch
+    {
+        "Ana Yemek" => ("cat-ana-yemek", "fa-solid fa-utensils"),
+        "İçecek" => ("cat-icecek", "fa-solid fa-mug-hot"),
+        "Tatlı" => ("cat-tatli", "fa-solid fa-cake-candles"),
+        "Başlangıç" => ("cat-baslangic", "fa-solid fa-bowl-food"),
+        _ => ("cat-ana-yemek", "fa-solid fa-tag")
+    };
+}
+
+@if (TempData["SuccessMessage"] is string successMessage && !string.IsNullOrWhiteSpace(successMessage))
+{
+    <div class="alert alert-success alert-dismissible fade show d-flex align-items-center gap-2 rounded-3 small mb-4" role="alert">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>@successMessage</span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Kapat"></button>
+    </div>
+}
+
+@if (TempData["ErrorMessage"] is string errorMessage && !string.IsNullOrWhiteSpace(errorMessage))
+{
+    <div class="alert alert-danger alert-dismissible fade show d-flex align-items-center gap-2 rounded-3 small mb-4" role="alert">
+        <i class="fa-solid fa-circle-exclamation"></i>
+        <span>@errorMessage</span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Kapat"></button>
+    </div>
+}
+
+<!-- Üst Başlık ve Yeni Ürün Butonu -->
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+    <div>
+        <h2 class="h5 fw-bold mb-1">Genel Bakış &amp; Ürün Listesi</h2>
+        <p class="text-muted small mb-0">
+            Dijital menünüzde yer alan tüm ürünleri buradan görüntüleyebilir, düzenleyebilir veya silebilirsiniz.
+        </p>
+    </div>
+    <div>
+        <a asp-controller="Admin" asp-action="Create" class="btn-admin-primary">
+            <i class="fa-solid fa-plus"></i>
+            <span>Yeni Ürün Ekle</span>
+        </a>
+    </div>
+</div>
+
+<!-- 3 İstatistik Kartı -->
+<div class="row g-4 mb-4">
+    <div class="col-xl-4 col-md-6">
+        <div class="admin-stat-card">
+            <div>
+                <div class="admin-stat-label">Toplam Ürün</div>
+                <div class="admin-stat-value">@Model.TotalProducts</div>
+                <div class="admin-stat-sub">Menüde aktif listelenen ürün</div>
+            </div>
+            <div class="admin-stat-icon amber">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-4 col-md-6">
+        <div class="admin-stat-card">
+            <div>
+                <div class="admin-stat-label">Kategori Sayısı</div>
+                <div class="admin-stat-value">@Model.CategoryCount</div>
+                <div class="admin-stat-sub">Başlangıç, Ana Yemek, İçecek, Tatlı</div>
+            </div>
+            <div class="admin-stat-icon emerald">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-4 col-md-12">
+        <div class="admin-stat-card">
+            <div>
+                <div class="admin-stat-label">Ortalama Fiyat</div>
+                <div class="admin-stat-value">@Model.AveragePrice.ToString("N0", trCulture) ₺</div>
+                <div class="admin-stat-sub">Güncel tüm kategoriler ortalaması</div>
+            </div>
+            <div class="admin-stat-icon indigo">
+                <i class="fa-solid fa-tags"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Ürün Listesi Tablosu -->
+<div class="admin-card">
+    <div class="admin-card-header">
+        <div class="d-flex align-items-center gap-2">
+            <i class="fa-solid fa-list-ul text-muted"></i>
+            <h3 class="admin-card-title">Kayıtlı Menü Ürünleri</h3>
+        </div>
+
+        <div class="input-group input-group-sm" style="max-width: 260px;">
+            <span class="input-group-text bg-light border-end-0 text-muted">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+            <input type="text" id="adminTableSearch" class="form-control border-start-0 bg-light"
+                   placeholder="Ürün veya kategori ara..." />
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table admin-table align-middle mb-0" id="adminMenuTable">
+            <thead>
+                <tr>
+                    <th style="width: 84px;">Fotoğraf</th>
+                    <th>Ürün Adı</th>
+                    <th>Kategori</th>
+                    <th>Fiyat</th>
+                    <th class="text-end" style="width: 190px;">İşlemler</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Products.Count == 0)
+                {
+                    <tr>
+                        <td colspan="5" class="text-center py-5 text-muted">
+                            <i class="fa-solid fa-utensils fa-2x mb-2 d-block opacity-50"></i>
+                            Henüz kayıtlı bir ürün bulunmuyor. Sağ üstteki <strong>Yeni Ürün Ekle</strong> butonuyla ilk ürününüzü oluşturabilirsiniz.
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var product in Model.Products)
+                    {
+                        var (catClass, iconClass) = GetCategoryStyle(product.Category);
+                        <tr>
+                            <td>
+                                <img src="@product.ImageUrl"
+                                     alt="@product.Name"
+                                     class="admin-product-thumb" />
+                            </td>
+                            <td>
+                                <div class="admin-product-name">@product.Name</div>
+                                @if (!string.IsNullOrWhiteSpace(product.Description))
+                                {
+                                    <div class="admin-product-desc">@product.Description</div>
+                                }
+                            </td>
+                            <td>
+                                <span class="admin-cat-badge @catClass">
+                                    <i class="@iconClass"></i> @product.Category
+                                </span>
+                            </td>
+                            <td>
+                                <span class="admin-price-text">@product.Price.ToString("N2", trCulture) ₺</span>
+                            </td>
+                            <td class="text-end">
+                                <div class="d-inline-flex gap-2">
+                                    <a asp-controller="Admin" asp-action="Edit" asp-route-id="@product.Id" class="btn-table-edit">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                        <span>Düzenle</span>
+                                    </a>
+                                    <form method="post"
+                                          asp-controller="Admin"
+                                          asp-action="Delete"
+                                          asp-route-id="@product.Id"
+                                          class="d-inline m-0"
+                                          onsubmit="return confirm('Bu ürünü menüden silmek istediğinize emin misiniz?');">
+                                        <button type="submit" class="btn-table-delete border-0">
+                                            <i class="fa-regular fa-trash-can"></i>
+                                            <span>Sil</span>
+                                        </button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        (function () {
+            const searchInput = document.getElementById('adminTableSearch');
+            const rows = document.querySelectorAll('#adminMenuTable tbody tr');
+            if (!searchInput) return;
+
+            searchInput.addEventListener('input', function () {
+                const term = this.value.trim().toLocaleLowerCase('tr-TR');
+                rows.forEach(row => {
+                    const text = row.innerText.toLocaleLowerCase('tr-TR');
+                    row.style.display = text.includes(term) ? '' : 'none';
+                });
+            });
+        })();
+    </script>
+}

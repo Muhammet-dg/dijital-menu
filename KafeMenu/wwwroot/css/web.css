@@ -1,0 +1,614 @@
+/* ==========================================================================
+   Aroma Bistro - Dijital Menü Vitrin Teması (web.css)
+   Renk Paleti: Koyu Kahve / Antrasit (#1C1613), Krem (#FAF6F0), Altın/Amber (#C88A3B)
+   ========================================================================== */
+
+:root {
+    --web-espresso: #1C1613;
+    --web-espresso-soft: #2A201B;
+    --web-cream: #FAF6F0;
+    --web-cream-alt: #F3ECE1;
+    --web-surface: #FFFFFF;
+    --web-border: #EAE0D2;
+    --web-amber: #C88A3B;
+    --web-amber-hover: #AD7126;
+    --web-amber-soft: rgba(200, 138, 59, 0.14);
+    --web-text: #241D18;
+    --web-text-muted: #6F6056;
+    --web-font-serif: 'Playfair Display', Georgia, serif;
+    --web-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --web-shadow-sm: 0 4px 20px rgba(28, 22, 19, 0.05);
+    --web-shadow-md: 0 14px 36px rgba(28, 22, 19, 0.10);
+    --web-shadow-lg: 0 24px 48px rgba(28, 22, 19, 0.16);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.web-body {
+    font-family: var(--web-font-sans);
+    background-color: var(--web-cream);
+    color: var(--web-text);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+.font-serif {
+    font-family: var(--web-font-serif);
+}
+
+/* ---------- Navbar ---------- */
+.web-navbar {
+    background-color: rgba(28, 22, 19, 0.90);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 245, 230, 0.08);
+    padding: 0.9rem 0;
+    transition: all 0.3s ease;
+}
+
+.web-navbar.scrolled {
+    background-color: rgba(24, 18, 15, 0.97);
+    padding: 0.65rem 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.web-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+}
+
+.web-brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #D99B4E 0%, #A96E24 100%);
+    color: #1C1613;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    box-shadow: 0 6px 16px rgba(200, 138, 59, 0.35);
+    transition: transform 0.25s ease;
+}
+
+.web-brand:hover .web-brand-icon {
+    transform: rotate(-6deg) scale(1.04);
+}
+
+.web-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.web-brand-title {
+    font-family: var(--web-font-serif);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #FFFDF9;
+    letter-spacing: 0.01em;
+}
+
+.web-brand-sub {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #D4A974;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.web-navbar .nav-link {
+    color: rgba(255, 248, 238, 0.82);
+    font-weight: 500;
+    font-size: 0.94rem;
+    padding: 0.5rem 1rem !important;
+    position: relative;
+    transition: color 0.25s ease;
+}
+
+.web-navbar .nav-link:hover,
+.web-navbar .nav-link.active {
+    color: #F2C488;
+}
+
+.web-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: 0.25rem;
+    height: 2px;
+    background-color: var(--web-amber);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+}
+
+.web-navbar .nav-link:hover::after,
+.web-navbar .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+.btn-web-admin {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, #D59646 0%, #B4772A 100%);
+    color: #1C1613 !important;
+    font-weight: 700;
+    font-size: 0.875rem;
+    padding: 0.58rem 1.25rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 231, 198, 0.35);
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(200, 138, 59, 0.28);
+    transition: all 0.25s ease;
+}
+
+.btn-web-admin:hover {
+    background: linear-gradient(135deg, #E2A657 0%, #C48433 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(200, 138, 59, 0.42);
+}
+
+.web-navbar .navbar-toggler {
+    border: 1px solid rgba(255, 245, 230, 0.22);
+    color: #FAF6F0;
+    padding: 0.45rem 0.7rem;
+}
+
+.web-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(200, 138, 59, 0.35);
+}
+
+/* ---------- Hero Section ---------- */
+.web-hero {
+    position: relative;
+    min-height: 76vh;
+    display: flex;
+    align-items: center;
+    padding: 8.5rem 0 5.5rem;
+    background-color: var(--web-espresso);
+    background-image:
+        linear-gradient(115deg, rgba(20, 15, 12, 0.90) 0%, rgba(28, 22, 19, 0.74) 55%, rgba(28, 22, 19, 0.58) 100%),
+        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    color: #FFFDF9;
+    overflow: hidden;
+}
+
+.web-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 80% 25%, rgba(200, 138, 59, 0.22), transparent 55%);
+    pointer-events: none;
+}
+
+.web-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.web-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.45rem 1.05rem;
+    border-radius: 999px;
+    background: rgba(200, 138, 59, 0.16);
+    border: 1px solid rgba(224, 173, 107, 0.38);
+    color: #F3C88E;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 1.4rem;
+}
+
+.web-hero-title {
+    font-family: var(--web-font-serif);
+    font-size: clamp(2.4rem, 5.2vw, 4.1rem);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin-bottom: 1.25rem;
+    color: #FFFDF9;
+}
+
+.web-hero-title span {
+    color: #E3A75B;
+    font-style: italic;
+}
+
+.web-hero-desc {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    color: rgba(250, 246, 240, 0.82);
+    max-width: 580px;
+    margin-bottom: 2.1rem;
+}
+
+.btn-web-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: linear-gradient(135deg, #D59646 0%, #B4772A 100%);
+    color: #1C1613;
+    font-weight: 700;
+    font-size: 0.96rem;
+    padding: 0.88rem 1.8rem;
+    border-radius: 999px;
+    border: none;
+    text-decoration: none;
+    box-shadow: 0 10px 26px rgba(200, 138, 59, 0.35);
+    transition: all 0.25s ease;
+}
+
+.btn-web-primary:hover {
+    color: #1C1613;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(200, 138, 59, 0.48);
+    background: linear-gradient(135deg, #E2A657 0%, #C48433 100%);
+}
+
+.web-hero-hours {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.82rem 1.35rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #FAF6F0;
+    font-size: 0.88rem;
+    font-weight: 500;
+    backdrop-filter: blur(8px);
+}
+
+.web-status-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #4ADE80;
+    box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.22);
+}
+
+/* ---------- Highlights Strip ---------- */
+.web-highlights {
+    background-color: var(--web-surface);
+    border-bottom: 1px solid var(--web-border);
+    padding: 1.6rem 0;
+}
+
+.web-highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+}
+
+.web-highlight-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background-color: var(--web-amber-soft);
+    color: var(--web-amber-hover);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.web-highlight-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--web-text);
+    margin-bottom: 0.1rem;
+}
+
+.web-highlight-sub {
+    font-size: 0.82rem;
+    color: var(--web-text-muted);
+    margin-bottom: 0;
+}
+
+/* ---------- Menu Section ---------- */
+.web-menu-section {
+    padding: 5rem 0 5.5rem;
+}
+
+.web-section-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--web-amber-hover);
+    display: inline-block;
+    margin-bottom: 0.6rem;
+}
+
+.web-section-title {
+    font-family: var(--web-font-serif);
+    font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+    font-weight: 700;
+    color: var(--web-text);
+    margin-bottom: 0.75rem;
+}
+
+.web-section-subtitle {
+    color: var(--web-text-muted);
+    max-width: 560px;
+    margin: 0 auto;
+    font-size: 0.98rem;
+    line-height: 1.65;
+}
+
+/* Category Filter Pills */
+.web-category-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.65rem;
+    margin: 2.5rem 0 3rem;
+}
+
+.web-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.68rem 1.35rem;
+    border-radius: 999px;
+    background-color: var(--web-surface);
+    border: 1px solid var(--web-border);
+    color: var(--web-text-muted);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 8px rgba(28, 22, 19, 0.04);
+}
+
+.web-filter-btn:hover {
+    border-color: var(--web-amber);
+    color: var(--web-text);
+    transform: translateY(-1px);
+}
+
+.web-filter-btn.active {
+    background-color: var(--web-espresso);
+    border-color: var(--web-espresso);
+    color: #F6D09B;
+    box-shadow: 0 8px 20px rgba(28, 22, 19, 0.2);
+}
+
+/* Product Cards */
+.web-menu-card {
+    background-color: var(--web-surface);
+    border: 1px solid var(--web-border);
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--web-shadow-sm);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.web-menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--web-shadow-md);
+    border-color: rgba(200, 138, 59, 0.45);
+}
+
+.web-card-img-wrap {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #2A201B;
+}
+
+.web-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.55s ease;
+}
+
+.web-menu-card:hover .web-card-img {
+    transform: scale(1.07);
+}
+
+.web-card-category {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.36rem 0.85rem;
+    border-radius: 999px;
+    background-color: rgba(28, 22, 19, 0.82);
+    backdrop-filter: blur(8px);
+    color: #F5CE98;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    border: 1px solid rgba(255, 240, 218, 0.16);
+}
+
+.web-card-body {
+    padding: 1.45rem 1.45rem 1.35rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.web-card-title {
+    font-family: var(--web-font-serif);
+    font-size: 1.28rem;
+    font-weight: 700;
+    color: var(--web-text);
+    margin-bottom: 0.55rem;
+    line-height: 1.3;
+}
+
+.web-card-desc {
+    font-size: 0.89rem;
+    line-height: 1.6;
+    color: var(--web-text-muted);
+    margin-bottom: 1.25rem;
+    flex-grow: 1;
+}
+
+.web-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1rem;
+    border-top: 1px dashed var(--web-border);
+}
+
+.web-card-price {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--web-espresso);
+    letter-spacing: -0.02em;
+}
+
+.web-card-price span {
+    color: var(--web-amber-hover);
+    font-size: 1.05rem;
+    margin-left: 2px;
+}
+
+.web-card-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--web-amber-hover);
+    background-color: var(--web-amber-soft);
+    padding: 0.32rem 0.72rem;
+    border-radius: 999px;
+}
+
+.web-menu-item.is-hidden {
+    display: none;
+}
+
+/* ---------- Editorial Story Band ---------- */
+.web-story-band {
+    background-color: var(--web-espresso);
+    color: #FAF6F0;
+    padding: 4.5rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.web-story-card {
+    background-color: var(--web-espresso-soft);
+    border: 1px solid rgba(255, 240, 220, 0.08);
+    border-radius: 20px;
+    padding: 2rem;
+    height: 100%;
+    transition: border-color 0.25s ease;
+}
+
+.web-story-card:hover {
+    border-color: rgba(200, 138, 59, 0.38);
+}
+
+.web-story-num {
+    font-family: var(--web-font-serif);
+    font-size: 2rem;
+    font-weight: 700;
+    color: #E3A75B;
+    line-height: 1;
+    margin-bottom: 0.9rem;
+}
+
+/* ---------- Footer ---------- */
+.web-footer {
+    background-color: #14100E;
+    color: rgba(250, 246, 240, 0.75);
+    padding: 3.75rem 0 2rem;
+    border-top: 1px solid rgba(255, 240, 220, 0.07);
+}
+
+.web-footer-heading {
+    font-family: var(--web-font-serif);
+    color: #FFFDF9;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.web-footer-link {
+    color: rgba(250, 246, 240, 0.7);
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    transition: color 0.2s ease;
+}
+
+.web-footer-link:hover {
+    color: #E3A75B;
+}
+
+.web-social-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #FAF6F0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.web-social-btn:hover {
+    background-color: var(--web-amber);
+    border-color: var(--web-amber);
+    color: #1C1613;
+    transform: translateY(-2px);
+}
+
+.web-footer-bottom {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 0.84rem;
+    color: rgba(250, 246, 240, 0.5);
+}
+
+@media (max-width: 991.98px) {
+    .web-hero {
+        min-height: auto;
+        padding: 7.5rem 0 4.25rem;
+    }
+
+    .web-navbar .navbar-collapse {
+        background-color: #211915;
+        border: 1px solid rgba(255, 245, 230, 0.1);
+        border-radius: 16px;
+        padding: 1rem 1.25rem;
+        margin-top: 0.85rem;
+    }
+
+    .web-navbar .nav-link::after {
+        display: none;
+    }
+}

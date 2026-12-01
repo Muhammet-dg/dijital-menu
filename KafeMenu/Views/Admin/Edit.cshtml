@@ -1,0 +1,181 @@
+@model KafeMenu.Models.ProductFormViewModel
+@{
+    ViewData["Title"] = "Ürün Düzenle";
+    Layout = "_AdminLayout";
+}
+
+<!-- Geri Dönüş & Sayfa Başlığı -->
+<div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 mb-4">
+    <div>
+        <a asp-controller="Admin" asp-action="Index" class="text-decoration-none text-muted small fw-semibold d-inline-flex align-items-center gap-1 mb-1">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Menü Listesine Dön</span>
+        </a>
+        <h2 class="h5 fw-bold mb-0">Mevcut Ürünü Düzenle</h2>
+    </div>
+</div>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger rounded-3 small mb-4" role="alert">
+        <div class="fw-semibold mb-1">
+            <i class="fa-solid fa-circle-exclamation me-1"></i>
+            Lütfen formdaki hataları düzeltin:
+        </div>
+        <div asp-validation-summary="All" class="mb-0"></div>
+    </div>
+}
+
+<form method="post" enctype="multipart/form-data" asp-controller="Admin" asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="ExistingImageUrl" />
+
+    <div class="row g-4">
+        <!-- Sol Alan: Ürün Bilgileri -->
+        <div class="col-lg-8">
+            <div class="admin-card">
+                <div class="admin-card-header">
+                    <h3 class="admin-card-title">
+                        <i class="fa-regular fa-pen-to-square me-2 text-muted"></i>Ürün Bilgilerini Güncelle
+                    </h3>
+                    <span class="badge rounded-pill text-bg-light border text-muted px-3 py-2">Kayıt #@Model.Id</span>
+                </div>
+                <div class="admin-card-body">
+                    <div class="mb-3">
+                        <label asp-for="Name" class="admin-form-label">Ürün Adı <span class="text-danger">*</span></label>
+                        <input asp-for="Name"
+                               type="text"
+                               class="form-control admin-form-control"
+                               required />
+                        <span asp-validation-for="Name" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Category" class="admin-form-label">Kategori <span class="text-danger">*</span></label>
+                            <select asp-for="Category" class="form-select admin-form-select" required>
+                                @foreach (var category in ProductFormViewModel.AllowedCategories)
+                                {
+                                    <option value="@category">@category</option>
+                                }
+                            </select>
+                            <span asp-validation-for="Category" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Price" class="admin-form-label">Fiyat (₺) <span class="text-danger">*</span></label>
+                            <div class="input-group">
+                                <input asp-for="Price"
+                                       type="number"
+                                       step="0.01"
+                                       min="0.01"
+                                       class="form-control admin-form-control"
+                                       required />
+                                <span class="input-group-text bg-light fw-bold text-muted" style="border-radius: 0 10px 10px 0;">₺</span>
+                            </div>
+                            <span asp-validation-for="Price" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-0">
+                        <label asp-for="Description" class="admin-form-label">Açıklama</label>
+                        <textarea asp-for="Description"
+                                  class="form-control admin-form-control"
+                                  rows="5"></textarea>
+                        <span asp-validation-for="Description" class="text-danger small d-block"></span>
+                        <div class="form-text small">Ürünün menü kartında görünecek açıklamasını düzenleyebilirsiniz.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sağ Alan: Fotoğraf Değiştirme & Anlık Önizleme -->
+        <div class="col-lg-4">
+            <div class="admin-card h-100">
+                <div class="admin-card-header">
+                    <h3 class="admin-card-title">
+                        <i class="fa-regular fa-image me-2 text-muted"></i>Ürün Fotoğrafı
+                    </h3>
+                </div>
+                <div class="admin-card-body d-flex flex-column">
+                    <label for="editPhotoInput" class="admin-photo-preview-box has-image mb-3" id="editPhotoDropzone">
+                        <img src="@Model.ExistingImageUrl"
+                             data-original-src="@Model.ExistingImageUrl"
+                             alt="@Model.Name"
+                             class="admin-photo-preview-img"
+                             id="editPhotoPreviewImg" />
+                        <span class="admin-photo-badge" id="editPhotoBadge">Mevcut Görsel</span>
+                    </label>
+
+                    <input asp-for="Photo"
+                           type="file"
+                           class="form-control admin-form-control form-control-sm mb-2"
+                           id="editPhotoInput"
+                           accept=".jpg,.jpeg,.png,.webp,image/*" />
+                    <span asp-validation-for="Photo" class="text-danger small mb-1"></span>
+
+                    <div class="d-flex align-items-center justify-content-between mt-1">
+                        <span class="small text-muted text-truncate pe-2" id="editPhotoFileName">Değiştirmek için yeni görsel seçin</span>
+                        <button type="button" class="btn btn-sm btn-outline-secondary d-none" id="revertPhotoBtn">
+                            <i class="fa-solid fa-rotate-left me-1"></i>Geri Al
+                        </button>
+                    </div>
+
+                    <hr class="my-4 mt-auto" />
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn-admin-primary justify-content-center py-2">
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            <span>Değişiklikleri Kaydet</span>
+                        </button>
+                        <a asp-controller="Admin" asp-action="Index" class="btn btn-light border rounded-3 py-2 fw-semibold small text-muted">
+                            Vazgeç
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        (function () {
+            const input = document.getElementById('editPhotoInput');
+            const previewImg = document.getElementById('editPhotoPreviewImg');
+            const badge = document.getElementById('editPhotoBadge');
+            const fileNameEl = document.getElementById('editPhotoFileName');
+            const revertBtn = document.getElementById('revertPhotoBtn');
+
+            if (!input || !previewImg) return;
+            const originalSrc = previewImg.getAttribute('data-original-src');
+
+            function revertPreview() {
+                input.value = '';
+                previewImg.src = originalSrc;
+                badge.textContent = 'Mevcut Görsel';
+                fileNameEl.textContent = 'Değiştirmek için yeni görsel seçin';
+                revertBtn.classList.add('d-none');
+            }
+
+            input.addEventListener('change', function () {
+                const file = this.files && this.files[0];
+                if (!file) {
+                    revertPreview();
+                    return;
+                }
+
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    previewImg.src = e.target.result;
+                    badge.textContent = 'Yeni Görsel';
+                    fileNameEl.textContent = file.name;
+                    revertBtn.classList.remove('d-none');
+                };
+                reader.readAsDataURL(file);
+            });
+
+            revertBtn.addEventListener('click', revertPreview);
+        })();
+    </script>
+}

@@ -1,0 +1,470 @@
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\appsettings.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.staticwebassets.runtime.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.staticwebassets.endpoints.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.exe
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.deps.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.runtimeconfig.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.pdb
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.Broker.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\linux-x64\native\libmsalruntime.so
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\osx-arm64\native\msalruntime_arm64.dylib
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\osx-x64\native\msalruntime.dylib
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.csproj.AssemblyReference.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.AssemblyInfoInputs.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.AssemblyInfo.cs
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.csproj.CoreCompileInputs.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.RazorAssemblyInfo.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.RazorAssemblyInfo.cs
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\scopedcss\bundle\KafeMenu.styles.css
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\scopedcss\projectbundle\KafeMenu.bundle.scp.css
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\boz2a63g2x-{0}-lrlekjw8zh-lrlekjw8zh.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\e6k73bqnzy-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\18s7qcx5cz-{0}-0itrrolgu2-0itrrolgu2.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\7u6jlwzpcu-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\13d7st9uqw-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\l8xopv2d8n-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\iyy1kim8du-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\te1nyal6cg-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\xsx6tk4pj1-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\cxuwsdj5t6-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\49850amohk-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\49wqdhh37x-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\pgmen7i5jf-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\2nfag5ca4f-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\jsveqlr2ax-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\e0mun2y0zl-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\bgyr8cyq8s-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\fcq0ryg1ik-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\422nruvo8z-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\yys0ykv5ri-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\orzzu2xnmm-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\a7ov60uygr-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\l6mzzu4ya7-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\g9upfssieb-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\02gtm08t1t-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\2hyz3zd0zl-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\eqiltbp636-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\2rpkbgd6tl-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\wwt0qkxugm-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\il1018zipl-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\9bwy3yrx8o-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\eratdfuhis-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\60b7ow3fki-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\jgh2pylqi3-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\gjsqck8xwo-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\exus7dzi16-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\nolc8kdsi3-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\zneoymamft-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ahomqz4h2t-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\dnt7n476fd-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\0wh6fvsglu-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\cbfw3l3h7k-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\tkssw6lwee-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\3pmsotgnhh-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\kapd2jvb2o-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\5qyipfuydy-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\fayp6wkbem-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\pjbm4snj1b-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\wt9qq0xkfk-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\nezsmy1hqn-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\8sm8pmyodh-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\9ymjj4plpq-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\zesrlrawlk-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\9aooby28n2-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ynuk5txpod-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\d9u5l0geux-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\6663za4l3x-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\lfgw9p2xr1-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\jzgrccr6a2-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\kh84ajic56-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\mjjc63lf8l-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\0gl78jl3x3-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ckl6hc64my-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\6ilrdtofa6-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ovjvw4s03e-{0}-nzazu1v3d5-nzazu1v3d5.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\oekjfq21qc-{0}-nzazu1v3d5-nzazu1v3d5.gz
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.csproj.Up2Date
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\refint\KafeMenu.dll
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.pdb
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.genruntimeconfig.cache
+C:\Users\Muhammet\Desktop\web proje      (dijital menü)\KafeMenu\obj\Debug\net10.0\ref\KafeMenu.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\appsettings.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.staticwebassets.endpoints.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.staticwebassets.runtime.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.exe
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.deps.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.runtimeconfig.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\KafeMenu.pdb
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.Broker.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\linux-x64\native\libmsalruntime.so
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\osx-arm64\native\msalruntime_arm64.dylib
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\osx-x64\native\msalruntime.dylib
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.csproj.AssemblyReference.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.AssemblyInfoInputs.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.AssemblyInfo.cs
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.csproj.CoreCompileInputs.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.RazorAssemblyInfo.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.RazorAssemblyInfo.cs
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\scopedcss\bundle\KafeMenu.styles.css
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\scopedcss\projectbundle\KafeMenu.bundle.scp.css
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\e6k73bqnzy-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\18s7qcx5cz-{0}-0itrrolgu2-0itrrolgu2.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\7u6jlwzpcu-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\13d7st9uqw-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\l8xopv2d8n-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\iyy1kim8du-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\te1nyal6cg-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\xsx6tk4pj1-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\cxuwsdj5t6-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\49850amohk-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\49wqdhh37x-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\pgmen7i5jf-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\2nfag5ca4f-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\jsveqlr2ax-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\e0mun2y0zl-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\bgyr8cyq8s-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\fcq0ryg1ik-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\422nruvo8z-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\yys0ykv5ri-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\orzzu2xnmm-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\a7ov60uygr-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\l6mzzu4ya7-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\g9upfssieb-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\02gtm08t1t-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\2hyz3zd0zl-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\eqiltbp636-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\2rpkbgd6tl-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\wwt0qkxugm-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\il1018zipl-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\9bwy3yrx8o-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\eratdfuhis-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\60b7ow3fki-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\jgh2pylqi3-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\gjsqck8xwo-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\exus7dzi16-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\nolc8kdsi3-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\zneoymamft-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ahomqz4h2t-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\dnt7n476fd-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\0wh6fvsglu-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\cbfw3l3h7k-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\tkssw6lwee-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\3pmsotgnhh-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\kapd2jvb2o-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\5qyipfuydy-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\fayp6wkbem-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\pjbm4snj1b-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\wt9qq0xkfk-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\nezsmy1hqn-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\8sm8pmyodh-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\9ymjj4plpq-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\zesrlrawlk-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\9aooby28n2-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ynuk5txpod-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\d9u5l0geux-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\6663za4l3x-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\lfgw9p2xr1-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\jzgrccr6a2-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\kh84ajic56-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\mjjc63lf8l-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\0gl78jl3x3-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ckl6hc64my-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\6ilrdtofa6-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\ovjvw4s03e-{0}-nzazu1v3d5-nzazu1v3d5.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\oekjfq21qc-{0}-nzazu1v3d5-nzazu1v3d5.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.csproj.Up2Date
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\refint\KafeMenu.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.pdb
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.genruntimeconfig.cache
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\ref\KafeMenu.dll
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\boz2a63g2x-{0}-wthuzvobop-wthuzvobop.gz

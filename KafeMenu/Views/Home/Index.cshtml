@@ -1,0 +1,249 @@
+@using System.Globalization
+@model IReadOnlyList<KafeMenu.Models.Product>
+@{
+    ViewData["Title"] = "Dijital Menü";
+    Layout = "_WebLayout";
+    var trCulture = CultureInfo.GetCultureInfo("tr-TR");
+
+    static (string IconClass, string TagIcon, string TagText) GetCategoryMeta(string category) => category switch
+    {
+        "Ana Yemek" => ("fa-solid fa-utensils", "fa-solid fa-star", "Şefin Önerisi"),
+        "İçecek" => ("fa-solid fa-mug-hot", "fa-solid fa-fire", "Taze Demleme"),
+        "Tatlı" => ("fa-solid fa-cake-candles", "fa-solid fa-heart", "Günlük Artisan"),
+        "Başlangıç" => ("fa-solid fa-bowl-food", "fa-solid fa-leaf", "Taze Seçki"),
+        _ => ("fa-solid fa-utensils", "fa-solid fa-star", "Özel Lezzet")
+    };
+}
+
+<!-- Hero (Karşılama) Alanı -->
+<section class="web-hero" id="hero">
+    <div class="container">
+        <div class="web-hero-content">
+            <div class="web-hero-badge">
+                <i class="bi bi-stars"></i>
+                <span>QR Dijital Menü &bull; Taze &amp; Artisan</span>
+            </div>
+
+            <h1 class="web-hero-title">
+                Her Yudumda Tutku, <br />
+                Her Tabakta <span>Zanaat</span>
+            </h1>
+
+            <p class="web-hero-desc">
+                Özel kavrum kahve çekirdeklerimiz, şef dokunuşlu sıcak ana yemeklerimiz ve
+                günlük hazırlanan el yapımı tatlılarımızla modern bistro deneyimini keşfedin.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3">
+                <a href="#menu" class="btn-web-primary">
+                    <span>Menüyü Keşfet</span>
+                    <i class="fa-solid fa-arrow-down-long"></i>
+                </a>
+
+                <div class="web-hero-hours">
+                    <span class="web-status-dot"></span>
+                    <span>Şu an Açık &bull; 08:00 – 23:30</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Öne Çıkanlar Şeridi -->
+<section class="web-highlights">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="web-highlight-item">
+                    <span class="web-highlight-icon">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </span>
+                    <div>
+                        <div class="web-highlight-title">Taze &amp; Mevsimsel Mutfak</div>
+                        <p class="web-highlight-sub">Her sabah yerel üreticilerden seçilen malzemeler</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="web-highlight-item">
+                    <span class="web-highlight-icon">
+                        <i class="fa-solid fa-mug-saucer"></i>
+                    </span>
+                    <div>
+                        <div class="web-highlight-title">Nitelikli Özel Kavrum</div>
+                        <p class="web-highlight-sub">Etiyopya ve Kolombiya çekirdeklerinden taze çekim</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="web-highlight-item">
+                    <span class="web-highlight-icon">
+                        <i class="fa-solid fa-cake-candles"></i>
+                    </span>
+                    <div>
+                        <div class="web-highlight-title">Günlük Artisan Tatlılar</div>
+                        <p class="web-highlight-sub">Belçika çikolatası ile fırından taze lezzetler</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Dijital Menü Bölümü -->
+<section class="web-menu-section" id="menu">
+    <div class="container">
+        <div class="text-center">
+            <span class="web-section-eyebrow">Şefin Seçkisi</span>
+            <h2 class="web-section-title">Dijital Menümüz</h2>
+            <p class="web-section-subtitle">
+                Kategoriler arasında gezinerek damak tadınıza en uygun başlangıç, ana yemek,
+                içecek ve tatlılarımızı inceleyebilirsiniz.
+            </p>
+        </div>
+
+        <!-- Kategori Filtreleme Butonları -->
+        <div class="web-category-bar" role="group" aria-label="Kategori Filtresi">
+            <button type="button" class="web-filter-btn active" data-filter="Tümü">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Tümü</span>
+            </button>
+            <button type="button" class="web-filter-btn" data-filter="Başlangıç">
+                <i class="fa-solid fa-bowl-food"></i>
+                <span>Başlangıç</span>
+            </button>
+            <button type="button" class="web-filter-btn" data-filter="Ana Yemek">
+                <i class="fa-solid fa-utensils"></i>
+                <span>Ana Yemek</span>
+            </button>
+            <button type="button" class="web-filter-btn" data-filter="İçecek">
+                <i class="fa-solid fa-mug-hot"></i>
+                <span>İçecek</span>
+            </button>
+            <button type="button" class="web-filter-btn" data-filter="Tatlı">
+                <i class="fa-solid fa-ice-cream"></i>
+                <span>Tatlı</span>
+            </button>
+        </div>
+
+        <!-- Ürün Kartları -->
+        <div class="row g-4" id="menuGrid">
+            @if (Model.Count == 0)
+            {
+                <div class="col-12 text-center py-5 text-muted">
+                    <i class="fa-solid fa-mug-hot fa-2x mb-2 d-block opacity-50"></i>
+                    Şu anda menüde listelenen bir ürün bulunmamaktadır.
+                </div>
+            }
+            else
+            {
+                @foreach (var product in Model)
+                {
+                    var (iconClass, tagIcon, tagText) = GetCategoryMeta(product.Category);
+                    var priceText = product.Price % 1 == 0
+                        ? product.Price.ToString("N0", trCulture)
+                        : product.Price.ToString("N2", trCulture);
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 web-menu-item" data-category="@product.Category">
+                        <article class="web-menu-card">
+                            <div class="web-card-img-wrap">
+                                <img src="@product.ImageUrl"
+                                     alt="@product.Name"
+                                     class="web-card-img"
+                                     loading="lazy" />
+                                <span class="web-card-category">
+                                    <i class="@iconClass"></i>
+                                    @product.Category
+                                </span>
+                            </div>
+                            <div class="web-card-body">
+                                <h3 class="web-card-title">@product.Name</h3>
+                                <p class="web-card-desc">@product.Description</p>
+                                <div class="web-card-footer">
+                                    <div class="web-card-price">@priceText<span>₺</span></div>
+                                    <span class="web-card-tag">
+                                        <i class="@tagIcon"></i> @tagText
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                }
+            }
+        </div>
+    </div>
+</section>
+
+<!-- Hikayemiz / Atmosfer Bölümü -->
+<section class="web-story-band" id="hakkimizda">
+    <div class="container">
+        <div class="row align-items-end mb-4 g-3">
+            <div class="col-lg-7">
+                <span class="web-section-eyebrow" style="color: #E3A75B;">Aroma Bistro Felsefesi</span>
+                <h2 class="web-section-title text-white mb-0">Sıcak Bir Atmosfer, Unutulmaz Lezzetler</h2>
+            </div>
+            <div class="col-lg-5 text-lg-end">
+                <p class="mb-0 small" style="color: rgba(250, 246, 240, 0.72); line-height: 1.7;">
+                    Yemek yemek sadece bir ihtiyaç değil; sevdiklerinizle paylaşılan keyifli anların başlangıcıdır.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4 mt-1">
+            <div class="col-md-4">
+                <div class="web-story-card">
+                    <div class="web-story-num">01</div>
+                    <h5 class="font-serif text-white mb-2">Özenle Seçilmiş Çekirdekler</h5>
+                    <p class="small mb-0" style="color: rgba(250, 246, 240, 0.72); line-height: 1.7;">
+                        Haftalık mikro kavrum tesisimizden gelen kahvelerimiz her fincanda dengeli aroma sunar.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="web-story-card">
+                    <div class="web-story-num">02</div>
+                    <h5 class="font-serif text-white mb-2">Şef İmzalı Tarifler</h5>
+                    <p class="small mb-0" style="color: rgba(250, 246, 240, 0.72); line-height: 1.7;">
+                        Klasik Akdeniz ve dünya mutfağı tekniklerini modern dokunuşlarla tabaklara taşıyoruz.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="web-story-card">
+                    <div class="web-story-num">03</div>
+                    <h5 class="font-serif text-white mb-2">Temassız Dijital Menü</h5>
+                    <p class="small mb-0" style="color: rgba(250, 246, 240, 0.72); line-height: 1.7;">
+                        Güncel fiyat ve günlük eklenen özel lezzetlerimizi masanızdan tek dokunuşla takip edin.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        (function () {
+            const buttons = document.querySelectorAll('.web-filter-btn');
+            const items = document.querySelectorAll('.web-menu-item');
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const selected = this.getAttribute('data-filter');
+
+                    buttons.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    items.forEach(item => {
+                        const category = item.getAttribute('data-category');
+                        if (selected === 'Tümü' || category === selected) {
+                            item.classList.remove('is-hidden');
+                        } else {
+                            item.classList.add('is-hidden');
+                        }
+                    });
+                });
+            });
+        })();
+    </script>
+}
