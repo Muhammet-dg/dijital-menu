@@ -468,3 +468,4 @@ C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj
 C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.genruntimeconfig.cache
 C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\ref\KafeMenu.dll
 C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\compressed\boz2a63g2x-{0}-wthuzvobop-wthuzvobop.gz
+C:\Users\Muhammet\Desktop\GENEL Projeler\web proje  (dijital menü)\KafeMenu\obj\Debug\net10.0\KafeMenu.sourcelink.json

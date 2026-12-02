@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KafeMenu")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4f46f983f2822456c1c1f750e0550a29b4abf71")]
 [assembly: System.Reflection.AssemblyProductAttribute("KafeMenu")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KafeMenu")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
