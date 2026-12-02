@@ -115,5 +115,3 @@ Projede iş mantığını Controller katmanından ayırmak ve test edilebilir/ge
 - **Giriş Adresi:** `/Account/Login`
 - **Kullanıcı Adı:** `admin`
 - **Şifre:** `123456`
-
-> Güvenlik notu: Canlı ortama almadan önce `appsettings.json` içindeki `AdminAccount` bilgilerini ve bağlantı ayarlarını User Secrets veya ortam değişkenleri (Environment Variables) üzerinden yönetmeniz önerilir.
